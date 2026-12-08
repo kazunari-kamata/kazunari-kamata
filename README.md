@@ -15,7 +15,7 @@
 [![Backend](https://img.shields.io/badge/Focus-Backend%20Development-16A34A)](#)
 [![Support](https://img.shields.io/badge/Focus-Technical%20Support-9333EA)](#)
 
-インフラ運用、EOL対応、基盤更改、クラウド移行、Windows端末運用、レガシーWebシステム保守、社内SE業務、ユーザーサポート、運用改善に加え、フロントエンド／バックエンドのアプリケーション開発にも取り組んでいます。実務的なツール、検証記録、ドキュメントとともに、TypeScript・React・Vue・Node.js・Go・Rust を用いたコーディングの成果をまとめたプロフィールリポジトリです。
+インフラ運用、EOL対応、基盤更改、クラウド移行、Windows端末運用、レガシーWebシステム保守、運用改善に加え、フロントエンド／バックエンドのアプリケーション開発にも取り組んでいます。これまで社内SE業務とユーザーサポートにも対応してきました。実務的なツール、検証記録、ドキュメントとともに、TypeScript・React・Vue・Node.js・Go・Rust を用いたコーディングの成果をまとめたプロフィールリポジトリです。
 
 ## Featured Projects
 
